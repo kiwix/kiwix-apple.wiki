@@ -3,9 +3,9 @@
 Description: this build is a proof of concept of a new search interface
 
 Prepare:
-0. Upgrade / fresh install the app
-1. Make sure the library is refreshed at least once
-1.1 Download a book (optional)
+0. Upgrade / fresh install the app  
+1. Make sure the library is refreshed at least once  
+1.1 Download a book (optional)  
 
 What to test:
 1. Tap search bar
