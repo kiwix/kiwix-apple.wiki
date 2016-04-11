@@ -1,15 +1,13 @@
 ## Current Build
-### 20160407 Alpha
-Description: this build is a proof of concept of a new search interface
+### 1.5.2 Alpha
+Description: this build add support for indexed search
 
-Prepare:  
-1. Upgrade / fresh install the app  
-2. Make sure the library is refreshed at least once  
-3. Download a book (optional)  
-4. Tap search bar 
+Rule for identifying xapian indexes:
+if you have xyz.zim or xyz.zimaa, xyz.zimab, etc, please name your index folder xyz.zim.idx.
 
 What to test:  
-* tap on a tab to switch pages
-* slide horizontally above the keyboard to switch page
-* in the last tab (which is gonna be the search scope), take a look at the new has pic indicator and has index indicator. 
+* indexed search
+* universal search when have books with and without index at the same time.
 
+Note:
+* Now the universal (multi book) search put xapian research results in front of old search suggestion smart result. In the future, there will be other sorting choices.
