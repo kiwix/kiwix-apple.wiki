@@ -1,5 +1,3 @@
-I hope @kelson42 can see this!
-
 ## libkiwix
 * add api for has pic in reader.h / .cpp
 * embed xapian db into zim files
