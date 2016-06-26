@@ -1,1 +1,18 @@
-Now imagine you have 1 zim file and its idx folder. You can perform 2 type of search, title search (searchSuggestionSmart) and indexed search (xapian). You may get very different result from these 2 searches, since they work very differently. 
+Now imagine you have 1 zim file and its idx folder. You can perform 2 type of search, title search (searchSuggestionSmart) and indexed search (xapian). You may get very different results from them, since they work very differently. 
+
+So the question is, how do we get the best of both worlds?
+
+## Step1: Perform both searches
+Perform both searches and get an array of results from each search. So now you have two arrays, both containing objects like this:
+
+```
+class SearchResult {
+    let bookID: String
+    let title: String
+    let path: String?
+    let snippet: String?
+}
+```
+
+## Step2: Create hash table
+When performing title & indexed searches using a search term, it is likely that you may get the same article twice. We create a [Title: Result] or [ArticlePath: Result] dic/hash to get rid of article that appeared twice. In 1.6 BUILD 705, I use [Title: Result]. And choose to get rid of title search result and keep xapian search result, if same article appear
