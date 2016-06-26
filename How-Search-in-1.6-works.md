@@ -11,13 +11,24 @@ class SearchResult {
     let title: String
     let path: String?
     let snippet: String?
+    let probability: Double?
 }
 ```
 
 ## Step 2: Create hash table
-When performing title & indexed searches using a search term, it is likely that you may get the same article twice. We create a [title: SearchResult] or [path: SearchResult] dic/hash to get rid of article that appeared twice. In 1.6 BUILD 705, I use [title: SearchResult]. And choose to get rid of title search result and keep xapian search result if needed, since xapian results have snippets.
+When performing title & indexed searches using a search term, it is likely that you may get the same article twice. We create a [title: SearchResult] or [path: SearchResult] dic/hash to get rid of article that appeared twice. 
+
+In 1.6 BUILD 705, I use [title: SearchResult]. And choose to get rid of title search result and keep xapian search result if needed, since xapian results have snippets.
 
 ## Step 3: Calculate Levenshtein distance
 We now need a proper way to sort SearchResult objects from the dic/hash above. We don't want to use caseInsensitiveCompare on title, that'd be the same as title search. So we need to create a new metric. 
 
-In 1.6 I use [Levenshtein distance](https://en.wikipedia.org/wiki/Levenshtein_distance)
+In 1.6 I calculate [Levenshtein distance](https://en.wikipedia.org/wiki/Levenshtein_distance) on lower case string of search term and result titles. It describes similarity between search term & title.
+
+You may have noticed a big flaw in our system till this step. Our system gives xapian results a great disadvantage. The most relevant xapian result may have much longer titles than the search term, but Levenshtein distance of such result is long and the rank is low. We will address it in the next step!
+
+## Step 4: Utilize xapian probability
+If xapian give a search result 100% probability value, what does it mean? Well, it means xapian is quite sure this is exactly the article you want. It is very confident. So, we need to give such an article a boost, despite they may have (very) long Levenshtein distance to our search term. On the other hand, if xapian gives an article very low probability, then this article may have nothing to do with out search term. Wen may need to give such articles a penalty, even though they may share great similarity with the search term. 
+
+So how do we 
+In 1.6, the default value
