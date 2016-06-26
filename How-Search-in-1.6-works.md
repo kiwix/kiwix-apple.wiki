@@ -47,4 +47,4 @@ The first order derivative of f(x) is f'(x) = 1 / (x - 1.17129). f(x) decrease f
 
 Sort ascending by RankScore gives you final search ranks! 
 
-**Note:** In version 1.6 alphas, you can head over to Setting -> Boost Factor 🚀 to set your own (x1, y1) & (x2, y2), the app will solve m and n for you and use it in the next search. 
+**Note:** In version 1.6 alphas, you can head over to Setting -> Boost Factor 🚀 to set your own (x1, y1) & (x2, y2), tap calculate, the app will solve m and n for you and use it in the next search. 
