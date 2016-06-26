@@ -1,0 +1,1 @@
+Now imagine you have 1 zim file and its idx folder. You can perform 2 type of search, title search (searchSuggestionSmart) and indexed search (xapian). You may get very different result from these 2 searches, since they work very differently. 
