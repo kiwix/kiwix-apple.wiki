@@ -41,7 +41,7 @@ Solve for m & n, you get m = 6.4524 and n = 7.5576, [see plot here](http://www.w
 
 The first order derivative of f(x) is f'(x) = 1 / (x - 1.17129). f(x) decrease faster when x = 1, slower when x = 0.
 
-Step 5: Calculate rank score
+## Step 5: Calculate rank score
 For indexed search results: RankScore = Levenshtein distance * f(x) 
 For title search results: RankScore = Levenshtein distance * 1
 Sort ascending by RankScore gives you final search ranks! 
