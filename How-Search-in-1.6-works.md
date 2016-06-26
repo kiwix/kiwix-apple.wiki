@@ -21,7 +21,7 @@ It is likely that you may get the same article twice from the search above. We c
 In 1.6 BUILD 705, I use [title: SearchResult]. And choose to get rid of title search result and keep xapian search result if needed, since xapian results have snippets.
 
 ## Step 3: Calculate Levenshtein distance
-We now need a proper way to sort SearchResult objects from the dic/hash above. We don't want to use caseInsensitiveCompare on title, that'd be the same as title search. So we need to create a new metric. 
+Now we need a proper way to sort SearchResult objects from the dic/hash above. We don't want to use caseInsensitiveCompare on title, that'd be the same as title search. So we need to create a new metric. 
 
 In 1.6 I calculate [Levenshtein distance](https://en.wikipedia.org/wiki/Levenshtein_distance) on lower case string of search term and result titles. It describes similarity between search term & title.
 
