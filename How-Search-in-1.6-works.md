@@ -37,6 +37,6 @@ In 1.6, I use ln(n - m * prob) as this boost factor, the default value is derive
 - ln(n - m * 1.00) = 0.1
 - ln(n - m * 0.75) = 1.0
 
-Solve for m & n
+Solve for m & n, you get m = 6.4524 and n = 7.5576, [see plot here](http://www.wolframalpha.com/input/?i=ln(7.5576-6.4524+*+x))
 
 
