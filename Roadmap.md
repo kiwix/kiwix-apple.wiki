@@ -11,8 +11,8 @@ Features will be implemented on iOS first, unless otherwise noticed. Listed feat
   - make use of NSURLSession's discrepancy feature (download right now or let the system schedule download)
   - all these feature means we need a new UI
 2. Search
-  - [x] (alpha) embedded index in zim folder
-  - [] search term logic in xapian search (and, or, not)
+  - [x] embedded index in zim folder (alpha)
+  - [ ] search term logic in xapian search (and, or, not)
 3. Maps
   - show articles near me
   - show where an article is if article has geo tag
