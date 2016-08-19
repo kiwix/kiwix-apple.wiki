@@ -12,7 +12,7 @@ Features will be implemented on iOS first, unless otherwise noticed. Listed feat
   - all these feature means we need a new UI
 2. Search
   - [x] embedded index in zim folder (alpha)
-  - [ ] search term logic in xapian search (and, or, not)
+  - [ ] search term logic (and, or, not)
 3. Maps
   - show articles near me
   - show where an article is if article has geo tag
