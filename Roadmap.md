@@ -8,7 +8,7 @@ Features will be implemented on iOS first, unless otherwise noticed. Listed feat
   - update subscribed books automatically (refresh library, and download new zim file in the background, w/o launching app)
   - library.xml add label for nopic and index
   - filter books based on lang and book type
-  - make use of NSURLSession's discrepancy feature (download right now or let the system schedule download)
+  - make use of NSURLSession's discretionary feature (download right now or let the system schedule download)
   - all these feature means we need a new UI
 2. Search
   - [x] embedded index in zim folder (alpha)
