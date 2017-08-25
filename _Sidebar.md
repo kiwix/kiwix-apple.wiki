@@ -1,2 +1,2 @@
-- Issues and Enhancements
+- Feature Request
   - [Article markup](https://github.com/kiwix/apple/wiki/Article-markup)
