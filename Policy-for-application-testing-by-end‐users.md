@@ -19,7 +19,7 @@
   - we add all "client" testers as users to our Apple account with minimal rights ("Customer Support" is the one with minimal impact, see https://developer.apple.com/support/roles/) and only on their application
   - one or two "client" users are designated and granted the "App Manager" role so that they can update application details and stuff like that on their own
   - we create a dedicated internal tests "client team" on the application and add all client users to this team
-  - on this internal team, builds are not automatically available, so that the "client" test only builds that have first been validated as meaningful by us
+  - on this internal team, builds are automatically available, so that the loop is fast (see https://github.com/kiwix/apple/issues/581)
 - during the maintenance phase:
   - we keep only the one or two admins as users on our Apple Account (hence limiting the number of users in our account)
   - we create an external testers team with all other client users (hence allowing them to still test builds after an Apple review but this should be quite fast now that the application has been published once)
