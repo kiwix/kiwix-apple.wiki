@@ -7,11 +7,11 @@ Background:
 The videos in ZIM files are using WEBM codec, which for which there's native support from Safari 17. 
 The playback is supported via a JavaScript player, which currently relies on html5's `<video>` tag.
 
-### iOS known issue: starting a new video enters full screen, but the screen is black.
+### 1) iOS known issue: starting a new video enters full screen, but the screen is black.
 
 Solution: switch to Picture in Picture mode or exit the full screen mode and resume the video. From this point on, entering full screen should work as expected with both video and audio playing.
 
-### Playing / seeking is not working on Safari with a lower version than 17 (below iOS 17, and below macOS Monterey).
+### 2) Playing / seeking is not working on Safari with a lower version than 17 (below iOS 17, and below macOS Monterey).
 
 Solution: update to the latest possible system (and Safari) version.
 
