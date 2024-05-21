@@ -11,7 +11,11 @@ The playback is supported via a JavaScript player, which currently relies on htm
 
 Solution: switch to Picture in Picture mode or exit the full screen mode and resume the video. From this point on, entering full screen should work as expected with both video and audio playing.
 
-### 2) Playing / seeking is not working on Safari with a lower version than 17 (below iOS 17, and below macOS Monterey).
+### 2) Airplay is not working.
+
+This is a known issue, and a limitation from Apple side, that WEBM is not yet supported for AirPlay.
+
+### 3) Playing / seeking is not working on Safari with a lower version than 17 (below iOS 17, and below macOS Monterey).
 
 Solution: update to the latest possible system (and Safari) version.
 
