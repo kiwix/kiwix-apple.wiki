@@ -4,7 +4,7 @@ Video playback currently has many limitations, on both iOS and macOS.
 
 Background:
 
-The videos in ZIM files are using WEBM codec, which for which there's native support from Safari 17. 
+The videos in ZIM files are using WEBM codec, for which there's native support from Safari 17. 
 The playback is supported via a JavaScript player, which currently relies on html5's `<video>` tag.
 
 ### 1) iOS known issue: starting a new video enters full screen, but the screen is black.
