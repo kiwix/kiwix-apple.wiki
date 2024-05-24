@@ -20,7 +20,7 @@ This is a known issue, and a limitation from Apple side, that WEBM is not yet su
 This might happen depending on the initial size of the app screen. 
 Solution: hide the side bar, and make the app itself full screen first using the green system icon (top left corner). After this make the video content full screen.
 
-### 4) Playing / seeking is not working on Safari with a lower version than 17 (below iOS 17, and below macOS Monterey).
+### 4) Playing / seeking is not working on Safari with a lower version than 17 (below iOS 17, and below macOS Sonoma).
 
-Solution: update to the latest possible system (and Safari) version.
+Solution: update to the latest possible system (which will update as well WKWebView, supporting webm playback).
 
