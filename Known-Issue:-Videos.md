@@ -5,27 +5,27 @@ Here is the current status depending on the OS version:
 
 | macOS Sonoma +            |   |
 | ------------------------- | - |
-| plays audio / video       | 1 |
-| user can seek             | 1 |
-| fullscreen                | 1 |
+| plays audio / video       | ✅|
+| user can seek             | ✅ |
+| fullscreen                | ✅ |
 
 | macOS Ventura -           |   |
 | ------------------------- | - |
-| plays audio / video       | 1 |
-| user can seek             | 0 |
-| fullscreen                | 1 |
+| plays audio / video       | ✅ |
+| user can seek             | ❌ |
+| fullscreen                | ✅ |
 
 | iOS / iPadOS 17 +         |   |
 | ------------------------- | - |
-| plays audio / video       | 1 |
-| user can seek             | 1 |
-| fullscreen                | 1 |
+| plays audio / video       | ✅ |
+| user can seek             | ✅ |
+| fullscreen                | ✅ |
 
 | iOS / iPadOS 16 -         |   |
 | ------------------------- | - |
-| plays audio / video       | 0 |
-| user can seek             | 0 |
-| fullscreen                | 0 |
+| plays audio / video       | ❌ |
+| user can seek             | ❌ |
+| fullscreen                | ❌ |
 
 
 Background:
