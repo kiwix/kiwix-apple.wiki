@@ -1,6 +1,32 @@
 Video playback currently has many limitations, on both iOS and macOS.
+### **TLDR: The best video experience is from Safari 17, which is available from iOS 17, iPadOS 17, and on macOS Sonoma.**
 
-### **The best video experience is from Safari 17, which is available from iOS 17, iPadOS 17, and pre-installed on macOS Sonoma.**
+Here is the current status depending on the OS version:
+
+| macOS Sonoma +            |   |
+| ------------------------- | - |
+| plays audio / video       | 1 |
+| user can seek             | 1 |
+| fullscreen                | 1 |
+
+| macOS Ventura -           |   |
+| ------------------------- | - |
+| plays audio / video       | 1 |
+| user can seek             | 0 |
+| fullscreen                | 1 |
+
+| iOS / iPadOS 17 +         |   |
+| ------------------------- | - |
+| plays audio / video       | 1 |
+| user can seek             | 1 |
+| fullscreen                | 1 |
+
+| iOS / iPadOS 16 -         |   |
+| ------------------------- | - |
+| plays audio / video       | 0 |
+| user can seek             | 0 |
+| fullscreen                | 0 |
+
 
 Background:
 
