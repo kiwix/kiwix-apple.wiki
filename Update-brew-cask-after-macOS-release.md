@@ -1,5 +1,5 @@
 **Automatic updates**
-It seems kiwix is automatically updated every 3 hours but brew bot.
+At the moment kiwix is automatically updated every ~3 hours by brew bot.
 
 To check if the new version is out, run:
 ```
