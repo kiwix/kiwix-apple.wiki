@@ -1,3 +1,13 @@
+**Automatic updates**
+It seems kiwix is automatically updated every 3 hours but brew bot.
+
+To check if the new version is out, run:
+```
+brew info kiwix
+```
+
+**Manually trigger**
+
 **Prerequisites**
 To open a PR from your terminal, you need the GitHub CLI (gh) installed and authenticated so Homebrew can fork the repository and submit the code on your behalf. 
 ```
@@ -17,3 +27,5 @@ brew bump-cask-pr kiwix --version="NEW_VERSION_NUMBER" --dry-run
 ```
 brew bump-cask-pr kiwix --version="NEW_VERSION_NUMBER"
 ```
+
+
